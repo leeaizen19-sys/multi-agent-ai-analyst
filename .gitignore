@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+qdrant_local/
+data/company.db
+evaluation/eval_results.csv
+.ipynb_checkpoints/

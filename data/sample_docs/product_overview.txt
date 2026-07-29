@@ -1,0 +1,15 @@
+Product Overview — Digital Banking Platform
+
+The platform offers three subscription tiers: Basic, Standard, and
+Premium. Basic customers get core account and payment features.
+Standard adds budgeting tools and third-party integrations. Premium
+adds priority support and advanced analytics.
+
+Customers can be billed monthly or annually. Annual billing customers
+historically have lower churn than month-to-month customers, likely
+because the up-front commitment reduces impulsive cancellations.
+
+The onboarding flow includes a setup wizard that walks new customers
+through linking an account, setting a budget, and enabling
+notifications. Completion of the wizard is tracked internally as a
+strong early indicator of long-term retention.

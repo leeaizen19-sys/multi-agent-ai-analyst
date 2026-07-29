@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Why are customers cancelling their subscription according to the support notes?",
+    "reference": "Main reasons: price sensitivity on the Basic plan for new customers, missing integrations on Standard, poor onboarding (not finishing the setup wizard), and billing confusion on monthly plans."
+  },
+  {
+    "question": "How many customers churned in Q1-2026?",
+    "reference": "A specific count from the customers table, filtered to quarter = 'Q1-2026' and churned = 1."
+  },
+  {
+    "question": "What subscription tiers does the platform offer?",
+    "reference": "Basic, Standard, and Premium."
+  },
+  {
+    "question": "What is 17% of 340, rounded to two decimals?",
+    "reference": "57.80"
+  }
+]

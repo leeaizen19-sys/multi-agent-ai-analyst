@@ -1,0 +1,20 @@
+Customer Retention Notes — Q1 2026
+
+Our support team logged the most common reasons customers gave for
+cancelling their subscription this quarter:
+
+1. Price sensitivity — customers on the Basic plan cited cost as the
+   top reason for leaving, especially those with less than 6 months
+   of tenure.
+2. Missing features — several Standard plan customers switched to a
+   competitor that offers integrations we do not yet support.
+3. Poor onboarding — customers who never completed the setup wizard
+   in their first two weeks churned at a much higher rate than those
+   who did.
+4. Billing confusion — a number of customers on month-to-month
+   contracts said unexpected charges made them lose trust in the
+   product.
+
+The support team recommends improving the onboarding checklist and
+offering a discounted annual plan to reduce price-driven churn among
+new customers.
