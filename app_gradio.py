@@ -1,9 +1,10 @@
+import os
 """
 F13 — Streaming frontend (Gradio version) + F14 — Deployment.
 
 The guide's reference frontend is Next.js; this Gradio version is the
 "free, no-card, easiest" path it also documents (Colab + Gradio
-demo.launch(share=True) -> public link for ~72h). It satisfies the same
+    demo.launch(share=True) -> public link for ~72h). It satisfies the same
 "Done when": the UI shows the live multi-agent trace (supervisor -> agent
 -> critic -> answer) with sources.
 
@@ -74,4 +75,4 @@ with gr.Blocks(title="Multi-Agent AI Analyst") as demo:
 if __name__ == "__main__":
     # share=True gives a public link (Colab/local) — the F14 "live URL" requirement.
 
-import os demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
